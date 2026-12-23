@@ -1,5 +1,7 @@
 # lumbung-infra-devops
 
+> **Core bisnis Lumbung:** Lumbung mengumpulkan hasil panen petani, menyortirnya, lalu mendistribusikannya. [Selengkapnya](https://github.com/Coding-Skuy/Lumbung-TownHall/blob/main/platform/versions/v1.0.1/BRD/00-ikhtisar.md).
+
 Infrastruktur dan DevOps Lumbung: CI, deploy, dan runbook operasional gudang.
 
 ## Cakupan CI

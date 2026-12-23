@@ -2,6 +2,18 @@
 
 Infrastruktur dan DevOps Lumbung: CI (MSIX/APK, Rust, Bun), deploy per environment, rahasia, backup, dan runbook.
 
+## Core bisnis divisi
+
+Lumbung mengumpulkan hasil panen petani, menyortirnya, lalu mendistribusikannya.
+
+Batas MVP: 3 komoditas pilot: cabai rawit merah, bawang merah, kangkung. 40 petani mitra, radius 25 km, target 2 ton per hari di akhir pilot 90 hari.
+
+Core bisnis mencakup hasil bumi secara umum. Tiga komoditas dan radius 25 km adalah batas fase pilot, bukan batas bisnis.
+
+- Rujukan: [BRD 00 v1.0.1](https://github.com/Coding-Skuy/Lumbung-TownHall/blob/main/platform/versions/v1.0.1/BRD/00-ikhtisar.md) (draft).
+- Angka, kontrak, dan aturan MVP tetap mengikuti dokumen v1.0.0 di bawah.
+- Jangan membangun hal di luar batas MVP tanpa tiket yang disetujui.
+
 ## Sumber kebenaran
 
 Requirement hidup di [Lumbung-TownHall](https://github.com/Coding-Skuy/Lumbung-TownHall), bukan di repo ini. Dilarang menduplikasi requirement di repo kode; requirement berubah = PR di Lumbung-TownHall dulu (versi beku `v1.0.0` tidak diedit; perubahan masuk v1.1.0/v2.0.0).
